@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+local-secrets/
+evidence*/
+infra/
+scripts/
+README.md
